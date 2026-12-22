@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vita Zhyliuk, Senior QA Engineer</title>
+<meta name="description" content="Senior QA Engineer with 10+ years in live games at Playtika: test strategy, payments, automation and API testing. Based in Wokingham, UK.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vita Zhyliuk, Senior QA Engineer">
+<meta property="og:description" content="10+ years testing live games at Playtika: test strategy, payments, automation and API testing. Based in Wokingham, UK.">
+<meta name="theme-color" content="#f3f4f9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="name" href="#main">Vita Zhyliuk</a>
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <div class="intro">
+      <h1>I decide what to test when there isn’t time to test <em>everything</em></h1>
+      <p class="lead">I’m a Senior QA Engineer with more than ten years in live games at Playtika. I plan testing around real risk and bug history, then do the hands-on work: manual, API and automated.</p>
+      <p class="actions">
+        <a class="button" href="mailto:vita.zhyliuk@gmail.com">Email me</a>
+        <a href="https://www.linkedin.com/in/vita-zhyliuk/">LinkedIn</a>
+        <a href="https://github.com/Vitalinka-Brutalinka">GitHub</a>
+      </p>
+      <p class="note">Wokingham, UK. Right to work, no visa needed.</p>
+    </div>
+
+    <section class="planner" aria-labelledby="planner-title">
+      <h2 id="planner-title">How I’d plan a game release</h2>
+      <p>Set the hours the team has. Testing starts with the highest risk and stops when time runs out.</p>
+      <label for="hours">Testing time <output id="hours-out" for="hours">26 hours</output></label>
+      <input id="hours" type="range" min="6" max="47" value="26">
+      <p class="summary" id="summary" aria-live="polite"></p>
+      <ol id="plan"></ol>
+      <p class="note">An invented release with example scores. Risk is impact × likelihood, each from 1 to 5.</p>
+    </section>
+  </section>
+
+  <section class="wrap block" id="results">
+    <h2>Results at Playtika</h2>
+    <dl class="results">
+      <div><dt>40%</dt><dd>less manual testing workload, after I introduced defect trend analysis</dd></div>
+      <div><dt>30%</dt><dd>less manual regression effort, through the UI automation I developed</dd></div>
+      <div><dt>30%</dt><dd>fewer post-release issues, which I contributed to by finding defects earlier</dd></div>
+      <div><dt>20%</dt><dd>more critical defects detected, with a better test strategy and risk analysis</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap block" id="experience">
+    <h2>Experience</h2>
+    <div class="jobs">
+      <article>
+        <p class="when">Feb 2026 to now</p>
+        <div>
+          <h3>Professional development</h3>
+          <p>Playwright with TypeScript, API testing in Postman and Python, and a course on AI in testing and building AI agents, which is in progress.</p>
+        </div>
+      </article>
+      <article>
+        <p class="when">Dec 2022 to Jan 2026</p>
+        <div>
+          <h3>Senior QA (General QA), Playtika</h3>
+          <ul>
+            <li>Created the test strategy for a new studio from scratch.</li>
+            <li>Tested Playtika’s in-house web payment system from the early stages of its development.</li>
+            <li>Tested in-app payments on Android, iOS and Windows, including Google Play Billing, App Store and Microsoft Store integration.</li>
+            <li>Created contract tests for Kafka topics.</li>
+            <li>Ran functional and exploratory tests with an AI bot alongside manual testing.</li>
+            <li>Led QA planning for new features and mentored QA engineers.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <p class="when">Jun 2018 to Dec 2022</p>
+        <div>
+          <h3>Automation QA Engineer, Playtika</h3>
+          <ul>
+            <li>Developed and supported UI automation in Java with WebDriver, Appium and Gauge.</li>
+            <li>Supported and ran API tests.</li>
+            <li>Set up TeamCity jobs and kept the test environment stable.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <p class="when">Dec 2014 to Jun 2018</p>
+        <div>
+          <h3>Manual QA Engineer, Playtika</h3>
+          <p>Regression, exploratory, progression and API testing, requirements analysis and test documentation.</p>
+        </div>
+      </article>
+      <article>
+        <p class="when">Jun 2009 to Dec 2014</p>
+        <div>
+          <h3>Internal IT Specialist, BaDM</h3>
+          <p>Company networks, Windows Server administration, monitoring with Zabbix and Nagios, and security policies.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap block" id="projects">
+    <h2>Practice projects</h2>
+    <div class="projects">
+      <article>
+        <h3>Playwright and TypeScript</h3>
+        <p>UI and API tests for a car expenses web app. The suite uses page objects, API service classes and saved sign-in states. It has a Docker image, a GitHub Actions workflow and Allure reporting.</p>
+        <p><a href="https://github.com/Vitalinka-Brutalinka/playwright_typescrypt_project">View the code on GitHub</a></p>
+      </article>
+      <article>
+        <h3>ClickUp API, tested two ways</h3>
+        <p>The full life cycle of a task, from creating it to deleting it, covered once in Postman and once in Python with pytest so I could compare the tools. The Python suite has a CircleCI pipeline.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap block" id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Testing</dt><dd>Functional, non-functional, regression, exploratory, integration and risk-based testing, root cause analysis</dd></div>
+      <div><dt>Platforms</dt><dd>Web, iOS, Android, Windows (UWP)</dd></div>
+      <div><dt>Automation</dt><dd>Playwright, Selenium, Appium, TestNG, JUnit, Gauge, in Java, TypeScript and Python</dd></div>
+      <div><dt>API and data</dt><dd>REST, Postman, Swagger, SQL, Kafka</dd></div>
+      <div><dt>Investigation</dt><dd>Charles, Fiddler, browser DevTools, Sentry</dd></div>
+      <div><dt>AI in QA</dt><dd>Claude, ChatGPT, an internal generative AI test tool</dd></div>
+      <div><dt>Delivery</dt><dd>Jenkins, TeamCity, Git, Jira, TestRail, Testomat.io, Confluence, Miro</dd></div>
+      <div><dt>Certificates</dt><dd>Oxford Artificial Intelligence Programme (Saïd Business School), ISTQB, CCNA</dd></div>
+      <div><dt>Education</dt><dd>Electronic Devices Engineering, Vinnitsa National Technical University (UK ENIC: comparable to Bachelor level)</dd></div>
+      <div><dt>Languages</dt><dd>English (professional), Ukrainian (native), Russian (C2)</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Looking for a senior QA engineer?</h2>
+    <p>Tell me about the product and the team. I can send my full CV by email.</p>
+    <p class="mail"><a href="mailto:vita.zhyliuk@gmail.com">vita.zhyliuk@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/vita-zhyliuk/">LinkedIn</a> <a href="https://github.com/Vitalinka-Brutalinka">GitHub</a></p>
+  </div>
+</footer>
+<script src="planner.js"></script>
+</body>
+</html>
