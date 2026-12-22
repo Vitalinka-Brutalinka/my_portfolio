@@ -39,7 +39,10 @@ a:hover { color: var(--signal); }
 .top nav a { text-decoration: none; font-size: .975rem; padding-block: .4rem; }
 
 .hero { background: var(--deep); margin-top: -1px; color: #e4def2; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(2.5rem, 5vw, 5rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(2.5rem, 5vw, 5rem); padding-block: clamp(2.5rem, 6vw, 5rem); }
+.intro { display: flex; flex-direction: column; }
+.intro h1 { margin-top: .02em; }
+.intro .actions { margin-top: auto; padding-top: 2rem; margin-bottom: 1rem; }
 .hero h1, .intro a { color: #fff; }
 .hero h1 em { color: var(--rose); }
 .intro .note { color: #c9bfe0; }
@@ -51,21 +54,21 @@ a:hover { color: var(--signal); }
 .intro .button { background: #fff; color: var(--deep); text-decoration: none; font-weight: 500; padding: .75rem 1.35rem; border-radius: var(--radius); }
 .intro .button:hover { background: var(--rose); color: var(--deep); }
 
-.game { background: var(--panel); color: var(--text); border-radius: 14px; padding: clamp(1.25rem, 2.5vw, 1.9rem); }
+.game { background: var(--panel); color: var(--text); border-radius: 14px; padding: 1.25rem 1.4rem; }
 .game :focus-visible { outline-color: var(--signal); }
 .game-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
-.game h2 { font-size: 1.75rem; }
+.game h2 { font-size: 1.5rem; }
 #round { font-size: .9rem; color: var(--quiet); }
-.screen { background: var(--page); border-radius: 10px; padding: 1.1rem .5rem .5rem; margin-block: 1.1rem; min-height: 19rem; }
-.screen h3 { padding-inline: .75rem; margin-bottom: .5rem; }
+.screen { background: var(--page); border-radius: 10px; padding: .8rem .4rem .4rem; margin-block: .8rem; min-height: 15.3rem; }
+.screen h3 { padding-inline: .75rem; margin-bottom: .25rem; font-size: 1.05rem; }
 #rows { list-style: none; padding: 0; }
-#rows button { width: 100%; display: flex; justify-content: space-between; gap: 1rem; padding: .7rem .75rem; border: 0; border-radius: 6px; background: none; color: var(--ink); font: inherit; font-variant-numeric: tabular-nums; text-align: left; cursor: pointer; }
+#rows button { width: 100%; display: flex; justify-content: space-between; gap: 1rem; padding: .42rem .75rem; border: 0; border-radius: 6px; background: none; color: var(--ink); font: inherit; font-variant-numeric: tabular-nums; text-align: left; cursor: pointer; }
 #rows span:last-child { font-weight: 500; white-space: nowrap; }
 #rows button:not(:disabled):hover { background: #e4e6f2; }
 #rows button:disabled { cursor: default; color: var(--quiet); }
 #rows button.bug { background: var(--signal); color: #fff; }
-#feedback { color: var(--ink); min-height: 4.7em; }
-.game-actions button { font: 500 1rem/1.4 var(--sans); padding: .6rem 1.1rem; border-radius: var(--radius); border: 1px solid var(--ink); background: none; color: var(--ink); cursor: pointer; }
+#feedback { color: var(--ink); font-size: 1rem; min-height: 3.2em; margin-bottom: .6rem; }
+.game-actions button { font: 500 1rem/1.4 var(--sans); padding: .45rem 1rem; border-radius: var(--radius); border: 1px solid var(--ink); background: none; color: var(--ink); cursor: pointer; }
 .game-actions #next { background: var(--ink); color: #fff; }
 .game-actions button:hover { background: var(--signal); border-color: var(--signal); color: #fff; }
 
@@ -83,10 +86,10 @@ a:hover { color: var(--signal); }
 .jobs article { scroll-margin-top: 1.5rem; }
 
 .block { padding-block: clamp(2.75rem, 6vw, 4.5rem); border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr); gap: 2rem 3rem; }
-.results div { display: grid; grid-template-columns: 7.5rem 1fr; align-items: baseline; gap: 1rem; }
-.results div + div { margin-top: .75rem; }
-.results dt { font: 300 3.1rem/1.1 var(--serif); letter-spacing: -.04em; color: var(--ink); }
-.results dd { max-width: 30rem; font-size: 1.125rem; }
+.results div { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: 1rem; }
+.results div + div { margin-top: 1.25rem; }
+.results dt { font: 300 3.1rem/1 var(--serif); letter-spacing: -.04em; font-variant-numeric: lining-nums; color: var(--ink); }
+.results dd { max-width: 30rem; font-size: 1.125rem; line-height: 1.4; }
 .jobs article { display: grid; grid-template-columns: 11.5rem 1fr; gap: .25rem 1.5rem; }
 .jobs article + article { margin-top: 2.5rem; }
 .when { color: var(--quiet); font-size: .975rem; }
@@ -113,6 +116,9 @@ footer :focus-visible { outline-color: #f3b6cd; }
   .hero-grid, .block { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 620px) {
+  .screen { min-height: 17rem; }
+  #rows button { padding-block: .65rem; }
+  #feedback { min-height: 4.8em; }
   .path ol { grid-template-columns: minmax(0, 1fr); }
   .path a { min-height: 0; flex-direction: row; gap: 1rem; }
   .path li:nth-child(n) { width: calc(var(--w) * 1%); }
