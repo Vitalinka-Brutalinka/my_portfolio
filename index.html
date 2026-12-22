@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vita Zhyliuk, Senior QA Engineer</title>
-<meta name="description" content="Senior QA Engineer with 10+ years in live games at Playtika: test strategy, payments, automation and API testing. Based in Wokingham, UK.">
+<meta name="description" content="Senior QA Engineer with 10+ years on live products: test strategy, payments, automation and API testing. Based in Wokingham, UK.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vita Zhyliuk, Senior QA Engineer">
-<meta property="og:description" content="10+ years testing live games at Playtika: test strategy, payments, automation and API testing. Based in Wokingham, UK.">
+<meta property="og:description" content="10+ years testing live products: test strategy, payments, automation and API testing. Based in Wokingham, UK.">
 <meta property="og:url" content="https://vita-zhyliuk.vercel.app/">
 <meta property="og:image" content="https://vita-zhyliuk.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vita Zhyliuk, Senior QA Engineer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f3f4f9">
+<meta name="theme-color" content="#33265c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top wrap">
+<header class="top-bar"><div class="top wrap">
   <a class="name" href="#main">Vita Zhyliuk</a>
   <nav aria-label="Sections">
     <a href="#experience">Experience</a>
@@ -32,30 +32,42 @@
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </nav>
-</header>
+</div></header>
 
 <main id="main">
-  <section class="hero wrap">
-    <div class="intro">
-      <h1>I decide what to test when there isn’t time to test <em>everything</em></h1>
-      <p class="lead">I’m a Senior QA Engineer with more than ten years in live games at Playtika. I plan testing around real risk and bug history, then do the hands-on work: manual, API and automated.</p>
-      <p class="actions">
-        <a class="button" href="mailto:vita.zhyliuk@gmail.com">Email me</a>
-        <a href="https://www.linkedin.com/in/vita-zhyliuk/">LinkedIn</a>
-        <a href="https://github.com/Vitalinka-Brutalinka">GitHub</a>
-      </p>
-      <p class="note">Wokingham, UK. Right to work, no visa needed.</p>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="intro">
+        <h1>I find the bug <em>before</em> your customers do</h1>
+        <p class="lead">I’m a Senior QA Engineer with more than ten years on live products, including web checkout and in-app payments. I test by hand, through the API and with automation.</p>
+        <p class="actions">
+          <a class="button" href="mailto:vita.zhyliuk@gmail.com">Email me</a>
+          <a href="https://www.linkedin.com/in/vita-zhyliuk/">LinkedIn</a>
+          <a href="https://github.com/Vitalinka-Brutalinka?tab=repositories">GitHub</a>
+        </p>
+        <p class="note">Wokingham, UK. Right to work, no visa needed.</p>
+      </div>
+      <section class="game" aria-labelledby="game-title">
+        <div class="game-head"><h2 id="game-title">Can you find the bug?</h2><p id="round"></p></div>
+        <div class="screen">
+          <h3 id="screen-title"></h3>
+          <ul id="rows"></ul>
+        </div>
+        <p id="feedback" aria-live="polite"></p>
+        <p class="game-actions"><button type="button" id="reveal">Show me</button><button type="button" id="next" hidden>Next screen</button></p>
+      </section>
     </div>
+  </section>
 
-    <section class="planner" aria-labelledby="planner-title">
-      <h2 id="planner-title">How I’d plan a game release</h2>
-      <p>Set the hours the team has. Testing starts with the highest risk and stops when time runs out.</p>
-      <label for="hours">Testing time <output id="hours-out" for="hours">26 hours</output></label>
-      <input id="hours" type="range" min="6" max="47" value="26">
-      <p class="summary" id="summary" aria-live="polite"></p>
-      <ol id="plan"></ol>
-      <p class="note">An invented release with example scores. Risk is impact × likelihood, each from 1 to 5.</p>
-    </section>
+  <section class="wrap path" aria-labelledby="path-title">
+    <h2 id="path-title">Five levels so far</h2>
+    <ol>
+      <li><a href="#it"><span>2009</span><strong>IT support and networks</strong></a></li>
+      <li><a href="#manual"><span>2014</span><strong>Manual QA</strong></a></li>
+      <li><a href="#automation"><span>2018</span><strong>Automation QA</strong></a></li>
+      <li><a href="#senior"><span>2022</span><strong>Senior QA</strong></a></li>
+      <li><a href="#ai"><span>2026</span><strong>AI in testing</strong></a></li>
+    </ol>
   </section>
 
   <section class="wrap block" id="results">
@@ -71,14 +83,14 @@
   <section class="wrap block" id="experience">
     <h2>Experience</h2>
     <div class="jobs">
-      <article>
+      <article id="ai">
         <p class="when">Feb 2026 to now</p>
         <div>
           <h3>Professional development</h3>
           <p>Playwright with TypeScript, API testing in Postman and Python, and a course on AI in testing and building AI agents, which is in progress.</p>
         </div>
       </article>
-      <article>
+      <article id="senior">
         <p class="when">Dec 2022 to Jan 2026</p>
         <div>
           <h3>Senior QA (General QA), Playtika</h3>
@@ -92,7 +104,7 @@
           </ul>
         </div>
       </article>
-      <article>
+      <article id="automation">
         <p class="when">Jun 2018 to Dec 2022</p>
         <div>
           <h3>Automation QA Engineer, Playtika</h3>
@@ -103,14 +115,14 @@
           </ul>
         </div>
       </article>
-      <article>
+      <article id="manual">
         <p class="when">Dec 2014 to Jun 2018</p>
         <div>
           <h3>Manual QA Engineer, Playtika</h3>
           <p>Regression, exploratory, progression and API testing, requirements analysis and test documentation.</p>
         </div>
       </article>
-      <article>
+      <article id="it">
         <p class="when">Jun 2009 to Dec 2014</p>
         <div>
           <h3>Internal IT Specialist, BaDM</h3>
@@ -158,9 +170,9 @@
     <h2>Looking for a senior QA engineer?</h2>
     <p>Tell me about the product and the team. I can send my full CV by email.</p>
     <p class="mail"><a href="mailto:vita.zhyliuk@gmail.com">vita.zhyliuk@gmail.com</a></p>
-    <p><a href="https://www.linkedin.com/in/vita-zhyliuk/">LinkedIn</a> <a href="https://github.com/Vitalinka-Brutalinka">GitHub</a></p>
+    <p><a href="https://www.linkedin.com/in/vita-zhyliuk/">LinkedIn</a> <a href="https://github.com/Vitalinka-Brutalinka?tab=repositories">GitHub</a></p>
   </div>
 </footer>
-<script src="planner.js"></script>
+<script src="game.js"></script>
 </body>
 </html>
